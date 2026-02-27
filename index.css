@@ -1,0 +1,64 @@
+@font-face {
+  font-family: 'E1234';
+  src: url('./assets/E1234.ttf') format('truetype');
+  font-weight: bolder;
+  font-style: normal;
+}
+body{
+    margin: 0;
+    background-color: #192044;
+    
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    
+    
+}
+.btns{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-left: 50px;
+    padding: 10px;
+    width: 40px;
+    height: 30px;
+
+             
+}
+button{
+background-color: #192044;
+color: #f4f7fc;
+font-family: 'E1234',sans-serif;
+border-radius:3px;
+border-color: #f4f7fc;
+border-width: thin;
+
+
+
+}
+
+.score-card{
+    background-color: black;
+    color: #e94868;
+    text-align: center;
+    font-size: 40px;
+    height:50px;
+    width: 100px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 2px;
+    margin-left: 20px;
+    font-family: 'E1234',sans-serif;
+    padding: 10px 2px;
+    
+}
+h3{
+    text-align: center;
+    color: #f4f7fc;
+    font-family: sans-serif;
+    font-size:x-large;
+    margin-bottom: 0px;
+}
